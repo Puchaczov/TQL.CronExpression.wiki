@@ -42,7 +42,7 @@ To use timeline evaluator, you won't need to know much more than when you perfor
 
 When your expression is correct, you will reveice object of evaluator, otherwise null. There is no need to check validation of expression before you request object of evaluator. Validation will be performed internally.
 
-## Evaluating datetimes
+## Evaluating next occurences
 
 After you successfully performed convertion from your string expression to object evaluator, you have object of type `ICronFireTimeEvaluator`. This interface contains three methods/properties
 
@@ -50,4 +50,4 @@ After you successfully performed convertion from your string expression to objec
 2. `ICronFireTimeEvaluator.IsSatisfiedBy(DateTimeOffset time)` of type `bool` which allows you to check if provided time will match generated date in future (your `ReferenceTime` must be set to date before your time variable)
 3. `ICronFireTimeEvaluator.NextFire()` of type `DateTimeOffset?` - evaluate next accord with provided expression
 
-When you exceed your expression that there is no more results to evaluate, you will receice null instead of DateTimeOffet value.
+When you exceed your expression that there is no more results to evaluate, you will receive null instead of DateTimeOffet value.
